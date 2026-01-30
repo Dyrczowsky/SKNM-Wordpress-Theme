@@ -1,0 +1,96 @@
+/**
+ * Add your design tokens as Tailwind theme variables.
+ *
+ * https://tailwindcss.com/docs/theme
+ */
+
+/**
+ * Your theme variables are merged with Tailwind’s defaults, either extending
+ * the default theme with new variables or overriding the values of existing
+ * variables.
+ */
+@theme {
+	/**
+	 * These theme variables use CSS variables set by WordPress using values
+	 * from your `theme.json` file.
+	 *
+	 * If you are using the classic editor, you should use hardcoded color
+	 * values instead of the `var()` functions below.
+     */
+	--color-background: var(--wp--preset--color--background);
+	--color-foreground: var(--wp--preset--color--foreground);
+	--color-primary: var(--wp--preset--color--primary);
+	--color-secondary: var(--wp--preset--color--secondary);
+	--color-tertiary: var(--wp--preset--color--tertiary);
+	--container-content: var(--wp--style--global--content-size);
+	--container-wide: var(--wp--style--global--wide-size);
+
+	/**
+	 * These are the default `font-family` theme variables included with
+     * Tailwind. You can update them below by adding custom fonts at the
+	 * beginning of each value.
+	 *
+	 * Default theme variables can be found in their entirety at the links
+	 * below, on GitHub or in Tailwind’s documentation, respectively:
+	 *
+	 * https://github.com/tailwindlabs/tailwindcss/blob/main/packages/tailwindcss/theme.css
+	 * https://tailwindcss.com/docs/theme#default-theme-variable-reference
+	 */
+	--font-sans:
+		ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+		"Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji", "Inter";
+	--font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+	--font-mono:
+		ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+		"Liberation Mono", "Courier New", monospace;
+
+	/**
+	 * Add your theme below:
+	 */
+
+	--color-navbar: #12111f;
+	--color-field-green: #69e778;
+	--color-field-yellow: #ffe368;
+
+	--color-field-pink: #ff85e4;
+	--color-article-background: #1b2c43;
+	--color-projects-title-blue: #0057c0;
+	--color-footer: #000e20;
+	--color-blog-card: #293340;
+
+	--color-opacity-24: rgba(255, 255, 255, 0.24);
+	--color-opacity-30: rgba(255, 255, 255, 0.3);
+	--color-opacity-40: rgba(255, 255, 255, 0.4);
+	--color-field-blue: #2794f8;
+	--color-field-blue-light: rgba(39, 148, 248, 0.9);
+
+	--color-text-extra: #b1c3d9;
+
+	--color-transparent: transparent;
+	--text-secondary: #f2f2f2;
+}
+
+/* Przywrócenie stylów Gutenberga w Tailwindowym środowisku */
+.wp-block-heading {
+	font-size: 2rem;
+	font-weight: 700;
+	margin-top: 2rem;
+	margin-bottom: 1rem;
+}
+
+.wp-block-paragraph,
+.entry-content p {
+	margin-bottom: 1.5rem;
+	line-height: 1.6;
+	font-size: 1.125rem;
+}
+
+.wp-block-image {
+	margin: 2rem 0;
+	text-align: center;
+}
+
+.wp-block-image img {
+	max-width: 100%;
+	height: auto;
+}

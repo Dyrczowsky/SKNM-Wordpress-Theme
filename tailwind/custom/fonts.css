@@ -1,0 +1,16 @@
+/**
+ * Custom `@font-face` rules
+ *
+ * These will be added immediately before Tailwind’s `base` layer.
+ */
+
+ @font-face  {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 100 200 300 400 500 600 700 800 900;
+    font-style: normal;
+    src: url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+}
+
+

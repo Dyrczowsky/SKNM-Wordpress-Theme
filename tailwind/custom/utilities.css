@@ -1,0 +1,190 @@
+/**
+ * Custom styles to immediately follow Tailwind’s `utilities` layer
+ *
+ * Add your own utility classes to this theme. Complex utility classes should
+ * be added using Tailwind’s plugin system:
+ *
+ * https://tailwindcss.com/docs/adding-custom-styles#adding-custom-utilities
+ */
+
+* {
+	/* --bg-navbar: #12111f; */
+	--field-green: #69e778;
+	--field-yellow: #ffe368;
+	--field-blue: #2794f8;
+	--field-pink: #ff85e4;
+	--article-background: #1b2c43;
+	--projects-title-blue: #0057c0;
+	--bg-footer: #000e20;
+}
+
+@utility border-navbar {
+	border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+@utility shadow-navbar {
+	box-shadow: 0px 4px 20px 0px rgba(4, 21, 41, 0.22);
+}
+
+@utility bg-gradient {
+	background: linear-gradient(180deg, #01050a 0%, #021f45 100%);
+}
+
+@utility border-vector-poles {
+	border: 0.25px solid rgba(13, 54, 107, 0.25);
+}
+
+@utility text-gradient {
+	background: linear-gradient(
+		89.09deg,
+		#ffffff -23.08%,
+		#c6cdf6 21.41%,
+		#1b3ffa 119.35%
+	);
+
+	color: transparent;
+	background-clip: text;
+}
+
+@utility gray-hero {
+	color: rgba(255, 255, 255, 0.72);
+}
+
+@utility bg-blur-pink {
+	background: rgba(255, 133, 228, 0.7);
+}
+
+@utility bg-blur-blue {
+	background: rgba(var(--field-blue), 0.5);
+}
+
+@utility bg-blur-green {
+	background: rgba(var(--field-green), 0.2);
+}
+
+@utility field {
+	background: rgba(255, 255, 255, 0.02);
+	border: 2px solid rgba(255, 255, 255, 0.3);
+	backdrop-filter: blur(500px);
+}
+
+@utility bg-topic-green {
+	background-color: var(--field-green);
+}
+
+@utility text-topic-green {
+	color: var(--field-green);
+}
+
+@utility bg-topic-blue {
+	background-color: var(--field-blue);
+}
+
+@utility text-topic-blue {
+	color: var(--field-blue);
+}
+
+@utility bg-topic-yellow {
+	background-color: var(--field-yellow);
+}
+
+@utility text-topic-yellow {
+	color: var(--field-yellow);
+}
+
+@utility border-topic-yellow {
+	border: 2px solid var(--field-yellow);
+}
+
+@utility bg-topic-pink {
+	background-color: var(--field-pink);
+}
+
+@utility text-topic-pink {
+	color: var(--field-pink);
+}
+
+.triangle {
+	width: 0px;
+	height: 0px;
+	border-style: solid;
+	border-width: 36px 0 0 36px;
+	border-color: transparent transparent transparent var(--field-blue);
+	transform: rotate(0deg);
+}
+
+@utility field-circle {
+	border: 4px solid var(--field-pink);
+	border-radius: 50%;
+	border-left-color: transparent;
+	/* Rotate the circle */
+	/* transform: rotate(-45deg); */
+}
+
+@utility bg-article {
+	background-color: var(--article-background);
+}
+
+@utility border-opacity-30 {
+	border-color: rgba(255, 255, 255, 0.3);
+}
+
+.long-arrow {
+	display: block;
+	margin: 30px auto;
+	width: 25px;
+	height: 25px;
+	border-top: 2px solid #000;
+	border-left: 2px solid #000;
+	transform: rotate(90deg) translate(-5px, -5px);
+	scale: 0.75;
+}
+
+.long-arrow::after {
+	content: "";
+	display: block;
+	width: 2px;
+	height: 45px;
+	background-color: black;
+	transform: rotate(-45deg) translate(15px, 4px);
+	left: 0;
+	top: 0;
+}
+
+@utility bg-projects-gradient {
+	background-color: linear-gradient(90deg, #ffffff 0%, #ebeef8 100%);
+}
+
+@utility bg-button-projects {
+	background: linear-gradient(
+		93.19deg,
+		#01050a -38.41%,
+		#00377e -23.82%,
+		#005ed7 156.16%
+	);
+}
+
+@utility bg-button-projects-light {
+	background: linear-gradient(
+		93.19deg,
+		rgba(1, 5, 10, 0.95) -38.41%,
+		rgba(0, 55, 126, 0.95) -23.82%,
+		rgba(0, 94, 215, 0.95) 156.16%
+	);
+}
+
+@utility text-projects-title-blue {
+	color: var(--projects-title-blue);
+}
+
+@utility bg-projetct-card-gradient {
+	background: linear-gradient(2.76deg, #ffffff 23.5%, #ebeef8 231.04%);
+}
+
+@utility border-project-card {
+	border: 1px solid rgba(0, 87, 192, 0.12);
+}
+
+@utility shadow-project {
+	box-shadow: 0px 4px 20px 0px rgba(182, 182, 182, 0.22);
+}

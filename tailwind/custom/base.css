@@ -1,0 +1,55 @@
+/**
+ * Custom styles to immediately follow Tailwind’s `base` layer
+ */
+
+/**
+ * This uses the background and foreground colors declared in the `theme.json`
+ * file and is applied both to the front end and in the block editor.
+ */
+body {
+	@apply bg-background text-foreground;
+}
+
+body {
+	font-family: "Inter", sans-serif;
+}
+
+/* kontener, w którym chcemy tło */
+.header-bg {
+	position: relative;
+	z-index: 0;
+	overflow: hidden;
+	min-height: 100vh;
+	background: linear-gradient(180deg, #07122a 0%, #021528 60%, #021a33 100%);
+}
+
+.article {
+	h1,
+	h2,
+	h3,
+	h4,
+	h5,
+	h6 {
+		color: #ffffff;
+	}
+
+	h1 {
+		@apply my-8 text-5xl font-bold;
+	}
+	h2 {
+		@apply my-6 text-4xl font-bold;
+	}
+	h3 {
+		@apply my-3 text-3xl font-bold;
+	}
+}
+
+.wp-block-post-content {
+	gap: 100px;
+}
+
+.wp-block-image img {
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+}
